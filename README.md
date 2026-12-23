@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Author** | Ilex Travis — Dallas College |
+| **Author** | Ilex Travis |
 | **Status** | Phase 1 complete · Phase 2 planned |
 | **Phase** | Phase 1 — CAD & Electrical Foundations |
 | **Tools** | AutoCAD (Web), hand sketching, Python (matplotlib) for annotation sheets |
@@ -157,5 +157,3 @@ with about 2.82 mm pitch, which is the main item for the 3D phase.
 - Mark the electrical terminals on the assembly drawing.
 
 ---
-
-*Built as part of a Dallas College CAD learning path.*
