@@ -7,6 +7,10 @@
 *.err
 plot.log
 
+# Python cache (tools/)
+__pycache__/
+*.pyc
+
 # OS clutter
 Thumbs.db
 Desktop.ini
