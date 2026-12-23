@@ -20,8 +20,7 @@ Foundational CAD modeling and dimensioning study of an incandescent bulb assembl
 ## Directory Layout
 - cad/ - Native CAD source files (.dwg, .dxf)
 - drawings/ - High-resolution scans or exported technical sheets (.pdf)
-- 
-enders/ - PNG/JPG blueprint snapshots embedded here
+- renders/ - PNG/JPG blueprint snapshots embedded here
 - docs/ - Calculations, component specs, wiring notes, and BOM
 
 ## Blueprints & Renders
