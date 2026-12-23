@@ -12,9 +12,9 @@ Foundational CAD modeling and dimensioning study of an incandescent bulb assembl
 - **Deliverables:** Source CAD or scanned manual sheets, annotated blueprints, and browser-viewable PNG/PDF renders.
 
 ## Milestones
-- [, ] Research & reference specifications
-- [, ] Initial rough layout & calculations
-- [, ] Primary CAD or manual technical draft
+- [x ] Research & reference specifications
+- [x ] Initial rough layout & calculations
+- [x ] Primary CAD or manual technical draft
 - [ ] Final annotated blueprint & exported renders
 
 ## Directory Layout
