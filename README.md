@@ -1,6 +1,6 @@
 # Lightbulb CAD Blueprint
 
-**Status:** Planned  
+**Status:** In Progress  
 **Phase:** Phase 1 - CAD & Electrical Foundations  
 **Tools:** AutoCAD  
 
@@ -12,16 +12,17 @@ Foundational CAD modeling and dimensioning study of an incandescent bulb assembl
 - **Deliverables:** Source CAD or scanned manual sheets, annotated blueprints, and browser-viewable PNG/PDF renders.
 
 ## Milestones
-- [ ] Research & reference specifications
-- [ ] Initial rough layout & calculations
-- [ ] Primary CAD or manual technical draft
+- [, ] Research & reference specifications
+- [, ] Initial rough layout & calculations
+- [, ] Primary CAD or manual technical draft
 - [ ] Final annotated blueprint & exported renders
 
 ## Directory Layout
 - cad/ - Native CAD source files (.dwg, .dxf)
 - drawings/ - High-resolution scans or exported technical sheets (.pdf)
-- enders/ - PNG/JPG blueprint snapshots embedded here
+- 
+enders/ - PNG/JPG blueprint snapshots embedded here
 - docs/ - Calculations, component specs, wiring notes, and BOM
 
 ## Blueprints & Renders
-*(Preview images will be added here as milestones are completed.)*
+- First front-view orthographic drawing completed in AutoCAD Web (Lightbulb_01.dwg)
